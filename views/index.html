@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9格監控牆</title>
+
+    <style>
+
+        /* 整個網頁 */
+        body {
+            margin: 0;
+            background-color: black;
+            overflow: hidden;
+        }
+
+        /* 監控牆 */
+        .video-grid {
+
+            display: grid;
+
+            /* 3欄 */
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 5px;
+
+            width: 100vw;
+            height: 100vh;
+
+            padding: 5px;
+
+            box-sizing: border-box;
+        }
+
+        /* 每個影片 */
+        video {
+
+            width: 100%;
+
+            /* 固定比例 */
+            aspect-ratio: 16 / 9;
+
+            object-fit: contain;
+            
+            background-color: black;
+
+            border: 1px solid #333;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="video-grid">
+
+        <video src="../videos/video1.mp4" autoplay muted loop controls></video>
+
+        <video src="../videos/video2.mp4" autoplay muted loop controls></video>
+
+        <video src="../videos/video3.mp4" autoplay muted loop controls></video>
+
+        <video src="../videos/video4.mp4" autoplay muted loop controls></video>
+
+        <video src="../videos/video5.mp4" autoplay muted loop controls></video>
+
+        <video src="../videos/video6.mp4" autoplay muted loop controls></video>
+
+        <video src="../videos/video7.mp4" autoplay muted loop controls></video>
+
+        <video src="../videos/video8.mp4" autoplay muted loop controls></video>
+
+        <video src="../videos/video9.mp4" autoplay muted loop controls></video>
+
+    </div>
+
+</body>
+
+</html>
